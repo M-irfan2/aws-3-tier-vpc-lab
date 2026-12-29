@@ -1,0 +1,13 @@
+user nginx;
+pid /run/nginx.pid;
+events {}
+http {
+    server {
+        listen 80;
+        location / {
+            proxy_pass http://APP_PRIVATE_IP:8080;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+        }
+    }
+}

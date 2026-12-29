@@ -1,0 +1,15 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime files
+*.log
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
